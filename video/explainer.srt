@@ -1,0 +1,23 @@
+01
+00:00:00,000 --> 00:00:06,000
+The Polytechnic Cyber Research Lab introduces Pollinator Commons, a twelve-week interdisciplinary app research program.
+
+02
+00:00:06,000 --> 00:00:12,000
+The program connects Urban ecology, Civic technology, Data science to investigate a practical question with a bounded pilot.
+
+03
+00:00:12,000 --> 00:00:18,000
+Our first research question is: How does the proposed interaction change the priority behavior or decision for residents?
+
+04
+00:00:18,000 --> 00:00:24,000
+Four work packages move from baseline and co-design to a working prototype, evaluation, and public research outputs.
+
+05
+00:00:24,000 --> 00:00:30,000
+The pilot measures useful task completion, with explicit safeguards and visible limitations. Expansion comes only after the evidence review.
+
+06
+00:00:30,000 --> 00:00:36,000
+Explore Pollinator Commons, its repositories, poster, and launch assets at https://polytechniccyber.institute/research.

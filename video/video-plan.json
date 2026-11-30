@@ -1,0 +1,57 @@
+{
+  "title": "Pollinator Commons in 36 seconds | PCRL research explainer",
+  "description": "Pollinator Commons is a twelve-week research program for residents. It investigates one narrow app interaction before considering scale: participants contribute a small observation and receive one explainable, actionable recommendation.\n\nExplore the program: https://polytechniccyber.institute/research?utm_source=youtube&utm_medium=social&utm_campaign=pollinator-commons\n\nResearch by the Polytechnic Cyber Research Lab (PCRL). Repositories and related assets are linked from the program page.\n\nEvidence base:\nUrban Greening and Reforestation — https://openalex.org/W7204062894\nA social-ecological-technological systems framework for urban ecosystem services — https://doi.org/10.1016/j.oneear.2022.04.007\nSustainable Development: A Tool for Urban Revitalization — https://openalex.org/W2603471089",
+  "tags": [
+    "PCRL",
+    "PolytechnicCyber",
+    "research",
+    "technology",
+    "Urban ecology",
+    "Civic technology",
+    "Data science"
+  ],
+  "scenes": [
+    {
+      "start": 0,
+      "end": 6,
+      "onScreen": "Pollinator Commons\nA PCRL research program",
+      "narration": "The Polytechnic Cyber Research Lab introduces Pollinator Commons, a twelve-week interdisciplinary app research program.",
+      "visual": "Black title card, white program title, green PCRL label, PCI logo."
+    },
+    {
+      "start": 6,
+      "end": 12,
+      "onScreen": "The idea\nUrban ecology + Civic technology + Data science",
+      "narration": "The program connects Urban ecology, Civic technology, Data science to investigate a practical question with a bounded pilot.",
+      "visual": "Disciplines appear one at a time along the green research thread."
+    },
+    {
+      "start": 12,
+      "end": 18,
+      "onScreen": "The research question\nHow does the proposed interaction change the priority behavior or decision for residents?",
+      "narration": "Our first research question is: How does the proposed interaction change the priority behavior or decision for residents?",
+      "visual": "Question headline with a subtle oversized question mark."
+    },
+    {
+      "start": 18,
+      "end": 24,
+      "onScreen": "12 weeks\nFrame → Prototype → Validate → Publish",
+      "narration": "Four work packages move from baseline and co-design to a working prototype, evaluation, and public research outputs.",
+      "visual": "Four roadmap nodes illuminate in sequence."
+    },
+    {
+      "start": 24,
+      "end": 30,
+      "onScreen": "Evidence before expansion\nUseful task completion",
+      "narration": "The pilot measures useful task completion, with explicit safeguards and visible limitations. Expansion comes only after the evidence review.",
+      "visual": "Evaluation metric and safeguard checklist."
+    },
+    {
+      "start": 30,
+      "end": 36,
+      "onScreen": "Explore the program\nhttps://polytechniccyber.institute/research",
+      "narration": "Explore Pollinator Commons, its repositories, poster, and launch assets at https://polytechniccyber.institute/research.",
+      "visual": "Canonical backlink and GitHub/Hugging Face labels with PCI logo."
+    }
+  ]
+}

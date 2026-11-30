@@ -1,0 +1,17 @@
+{
+  "studioVisibility": "private",
+  "outputsVisibility": "public",
+  "repositories": {
+    "github": "public",
+    "huggingFace": "public"
+  },
+  "approvalRequired": true,
+  "externalPublishing": "not-connected",
+  "checks": [
+    "Review evidence and source citations for Pollinator Commons",
+    "Confirm code, data, logo, music, and media licenses",
+    "Review channel copy, backlinks, captions, and accessibility",
+    "Approve repository visibility and publication timing",
+    "Keep an audit log and a rollback/unpublish path"
+  ]
+}
